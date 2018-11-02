@@ -20,3 +20,9 @@ while message:
 # you can use restrict like you filter your emails in Outlook
 messages = messages.Restrict('[Subject] = Hello World')
 ```
+```python
+messages = messages.Restrict('[SentOn] = yesterday')
+```
+```python
+messages = messages.Restrict('[SenderEmailAddress] = TargetEmail@outlook.com')
+```
