@@ -29,3 +29,7 @@ while message:
     if i > 5:
         break
 ```
+
+UPCOMING:
+- Filter by date
+    * if you're looking for yesterday's emails only, why would you run your script through the whole inbox?
