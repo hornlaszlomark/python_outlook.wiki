@@ -1,6 +1,11 @@
-Welcome to the python_outlook wiki! Thanks to win32com, you can utilize your outlook more than you've imagined before.
+```python
+# UNDER CONSTRUCTION !
+```
+Welcome to the python_outlook wiki! <p>
 
-Data pipelines are important but we still use emails to transfer data every day. Collecting these data and automatically processing them is the best time saver you can do for yourself. 
+You're here to learn about using Microsoft Outlook with Python.
+
+An estimated of 205 billion emails are sent everyday. Information exchange among businesses is still mostly by email messages. By the help of Python you can save time and improve accuracy by automating some task or you can improve your productivity by collecting data about your email habits and so on. 
 
 1. Find your email folders
 2. Loop through your emails
