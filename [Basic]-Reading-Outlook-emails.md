@@ -4,7 +4,7 @@ import win32com.client
 outlook = win32com.client.Dispatch("Outlook.Application").GetNameSpace("MAPI")
 
 root_folder = outlook.Folders.Item("Inbox")
-messages = root_folder.
+messages = root_folder.Items
 message = messages.GetLast()
 
 i = 0
